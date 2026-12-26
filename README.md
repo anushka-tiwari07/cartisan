@@ -29,7 +29,16 @@ The goal is to bridge the gap between local commerce and digital convenience whi
 
 ## Planned Technology Stack
 
-The technology stack will be finalised during development.
+- **Frontend:** React.js, HTML, CSS, JavaScript
+- **Styling:** Tailwind CSS
+- **Backend:** Node.js and Express.js
+- **API Development:** REST APIs
+- **Database:** MongoDB
+- **Location-Based Features:** Browser Geolocation API
+- **Version Control:** Git and GitHub
+- **Deployment:** Vercel
+
+The project will use a React-based frontend, an Express.js backend, and MongoDB for storing user, business, product, service, and order information. Browser geolocation will help customers discover nearby businesses and professionals.
 
 ## Getting Started
 
